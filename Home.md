@@ -22,6 +22,7 @@ MEDIUMTEXT |    16,777,215 (224−1) bytes = 16 MiB
 
 - javascript array cloning
  http://programmingsummaries.tistory.com/143
+>
     var a = [0, 1, 2, 3];
     var b = JSON.parse(JSON.stringify( a )); 
     var c = a.slice(); 
