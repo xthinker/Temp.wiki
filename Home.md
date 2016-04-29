@@ -6,6 +6,7 @@
 
 http://www.jacklmoore.com/notes/mouse-position/
 
+## 0429
 - mysql text
  http://stackoverflow.com/questions/13932750/tinytext-text-mediumtext-and-longtext-maximum-storage-sizes
 
